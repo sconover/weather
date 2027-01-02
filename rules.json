@@ -117,7 +117,8 @@
    16
   ],
   "short": "Mt. Rose",
-  "short_title": "Ski Rose?"
+  "short_title": "Ski Rose?",
+  "bluebird_clouds_max": 15
  },
  "donner": {
   "kind": "pass",
